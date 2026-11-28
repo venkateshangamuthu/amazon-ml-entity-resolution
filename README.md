@@ -17,3 +17,7 @@ Match ~1.73M business records from Source 1 against Sources 2 and 3 across count
 - notebooks/full_exploration.ipynb : full experiment history
 
 The competition data is not included. Kaggle notebook: ___
+
+## Team
+- Venkatesh A (venkateshangamuthu)
+- Rohit Kumar S (rohitkumarsundararajan)
