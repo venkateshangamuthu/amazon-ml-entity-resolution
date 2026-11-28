@@ -15,5 +15,3 @@ Match ~1.73M business records from Source 1 against Sources 2 and 3 across count
 ## Files
 - notebooks/final_pipeline.ipynb : training, threshold tuning, inference
 - notebooks/full_exploration.ipynb : full experiment history
-
-The competition data is not included. Kaggle notebook: ___
